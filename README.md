@@ -90,6 +90,7 @@ A significant portion of current AI innovation is happening in the audio space. 
 | <img src="https://cdn.brandfetch.io/presto.com?c=1idGuZjjNQsbnvHtiGk" width="32" alt="Presto logo"> | **Presto** | Drive-thru voice automation leader | [Visit](https://presto.com?ref=videosdk&utm_source=videosdk&utm_medium=referral) | [Details](https://videosdk.live/ai-apps/presto) |
 | <img src="https://cdn.brandfetch.io/replicastudios.com?c=1idGuZjjNQsbnvHtiGk" width="32" alt="Replicastudios logo"> | **Replicastudios** | Advanced AI voice and text-to-speech solutions for creative professionals. | [Visit](https://replicastudios.com?ref=videosdk&utm_source=videosdk&utm_medium=referral) | [Details](https://videosdk.live/ai-apps/replicastudios) |
 | <img src="https://cdn.brandfetch.io/resemble.ai?c=1idGuZjjNQsbnvHtiGk" width="32" alt="Resemble logo"> | **Resemble** | Create AI voices in minutes. Detect deepfakes instantly. | [Visit](https://www.resemble.ai?ref=videosdk&utm_source=videosdk&utm_medium=referral) | [Details](https://videosdk.live/ai-apps/resemble) |
+|  | [Nick Launches](https://nicklaunches.com/) |  |  |  |
 
 *This table includes all apps from the provided dataset. As your list grows, you might want to paginate or further categorize this section.*
 
