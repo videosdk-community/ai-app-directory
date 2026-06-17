@@ -38,6 +38,7 @@ Finding the right AI tool can be challenging. This directory is designed to simp
 Stay ahead of the curve! Here are some of the recent additions to our directory (based on the provided dataset, these are all "new" as of their publish date):
 
 *   **Kits:** Streamline your workflow with studio-quality AI audio tools. ([Details](https://videosdk.live/ai-apps/kits))
+*   **Remio:** Local-first AI memory and knowledge base desktop app for users and AI agents. ([Visit](https://remio.ai/))
 *   **Voicemod:** REAL TIME VOICE CHANGER & SOUNDBOARD. ([Details](https://videosdk.live/ai-apps/voicemod))
 *   **Dupdub:** All-in-one content creation platform. ([Details](https://videosdk.live/ai-apps/dupdub))
 *   *(...add a few more from your recent additions)*
