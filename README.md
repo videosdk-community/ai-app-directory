@@ -96,6 +96,7 @@ A significant portion of current AI innovation is happening in the audio space. 
 ## 🎬 AI Tools for Video (Coming Soon)
 
 Discover AI tools for video editing, generation, analysis, and more.
+*   **ImagineClip:** AI video generator for fun clips, avatar videos, stylized scenes, and shareable social content. ([Visit](https://imagineclip.com))
 *Placeholder for future tools.*
 Explore relevant tools on [VideoSDK AI Apps](https://videosdk.live/ai-apps?category=video).
 
