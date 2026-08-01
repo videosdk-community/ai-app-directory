@@ -57,6 +57,7 @@ Explore more top-rated tools on our [Best AI Tools page on VideoSDK](https://vid
 Leverage the power of AI without breaking the bank. Many tools offer free tiers or trials.
 
 *   **Voice.ai:** Offers Free Real Time Voice Changer and a large ecosystem of Free AI Voice tools. ([Details](https://videosdk.live/ai-apps/voice))
+*   **SaaSCity:** Free SaaS & AI product directory — every listing becomes a building on a live isometric city map. ([Visit](https://saascity.io))
 *   *(Add more tools here as you identify them with significant free offerings)*
 
 ## 🎧 AI Tools for Audio & Voice
