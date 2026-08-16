@@ -40,6 +40,7 @@ Stay ahead of the curve! Here are some of the recent additions to our directory 
 *   **Kits:** Streamline your workflow with studio-quality AI audio tools. ([Details](https://videosdk.live/ai-apps/kits))
 *   **Voicemod:** REAL TIME VOICE CHANGER & SOUNDBOARD. ([Details](https://videosdk.live/ai-apps/voicemod))
 *   **Dupdub:** All-in-one content creation platform. ([Details](https://videosdk.live/ai-apps/dupdub))
+*   **Agent QA:** Natural-language web and mobile testing with persistent test memory and an MCP server. ([GitHub](https://github.com/vostride/agent-qa))
 *   *(...add a few more from your recent additions)*
 
 ### Best AI Tools (Our Picks)
