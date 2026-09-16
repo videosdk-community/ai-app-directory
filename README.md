@@ -40,6 +40,7 @@ Stay ahead of the curve! Here are some of the recent additions to our directory 
 *   **Kits:** Streamline your workflow with studio-quality AI audio tools. ([Details](https://videosdk.live/ai-apps/kits))
 *   **Voicemod:** REAL TIME VOICE CHANGER & SOUNDBOARD. ([Details](https://videosdk.live/ai-apps/voicemod))
 *   **Dupdub:** All-in-one content creation platform. ([Details](https://videosdk.live/ai-apps/dupdub))
+*   **AI Tools Radar:** Discover, compare, and track AI products with a searchable AI tools directory and daily AI industry news. ([Visit](https://aitoolsradar.com/))
 *   *(...add a few more from your recent additions)*
 
 ### Best AI Tools (Our Picks)
